@@ -1,0 +1,4 @@
+project_id = "gzdlslqqlfxmrtjvtahv"
+
+[functions.lumina-chat]
+verify_jwt = false
